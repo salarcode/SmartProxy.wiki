@@ -1,11 +1,13 @@
 # How to use GFWList in SmartProxy
 
 **What is GFWList?**
+
 It is a list of rules around websites/urls that are being blocked in China. SmartProxy can use this list to populate the list of rules and bypass them automatically.
 
 For more information on GFWList please head to their repository here: https://github.com/gfwlist/gfwlist
 
 **How to subscribe to a GFWList**
+
 Please note that this guide is for English version of the extension.
 
 It is done in just a few steps.
