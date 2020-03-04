@@ -24,4 +24,5 @@ It is done in just a few steps.
 * Done, the rules are applied now.
 
 **Things to note**
+
 Because this lists thousands of rules it may slow down your browser and its browsing speed. Please be cautious about this. You can disable the subscriptions and activate them again at any time.
