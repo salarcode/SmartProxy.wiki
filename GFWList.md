@@ -6,7 +6,7 @@ It is a list of rules around websites/urls that are being blocked in China. Smar
 
 For more information on GFWList please head to their repository here: https://github.com/gfwlist/gfwlist
 
-**How to subscribe to a GFWList**
+**🔥 How to subscribe to a GFWList**
 
 Please note that this guide is for English version of the extension.
 
@@ -25,4 +25,4 @@ It is done in just a few steps.
 
 **Things to note**
 
-Because this lists thousands of rules it may slow down your browser and its browsing speed. Please be cautious about this. You can disable the subscriptions and activate them again at any time.
+Because this lists thousands of rules, it may slow down your browser and its browsing speed. Please be cautious about this. You can disable the subscriptions and activate them again at any time.
