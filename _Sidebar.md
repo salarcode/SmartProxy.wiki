@@ -1,6 +1,13 @@
 * [Smart Proxy](https://github.com/salarcode/SmartProxy/wiki)
+  * [Getting Started](https://github.com/salarcode/SmartProxy/wiki/Getting-Started)
   * [GFWList Guide](https://github.com/salarcode/SmartProxy/wiki/GFWList)
   * [Permissions Explained](https://github.com/salarcode/SmartProxy/wiki/Permissions)
   * [Privacy Notice](https://github.com/salarcode/SmartProxy/wiki/Privacy)
-* [Getting Started](https://github.com/salarcode/SmartProxy/wiki/Getting-Started)
 * Reference Guide
+  * [Proxy Modes](https://github.com/salarcode/SmartProxy/wiki/Proxy-Modes)
+  * General Options﻿
+  * Proxy Servers﻿
+  * Proxy Server Subscriptions﻿
+  * Smart Profiles﻿
+  * Proxyable Resources﻿
+  * Backup/Restore﻿
