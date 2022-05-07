@@ -1,5 +1,7 @@
 Proxy modes will dictate how the extension should work. You can change the active proxy mode from the menu that appears by clicking on the SmartProxy icon on the rop right corner of your browser. Here are the proxy modes that are available:
 
+[[https://github.com/salarcode/SmartProxy/blob/master/wiki/popup-simple.png|alt=popup]]
+
 * Direct (no proxy)
 
   No traffic will go through proxy servers.
