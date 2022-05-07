@@ -35,4 +35,6 @@ When this mode is active all the traffic will go through the selected proxy serv
 ## System Proxy
 In this mode the extension nor the browser itself won't make any decision whether to apply proxy to traffic or not. This decision is passed on to the operation system. This means if you have a third party proxy server app that runs on your operation system it will have control of your browsing traffic.
 
+[[https://github.com/salarcode/SmartProxy/blob/master/wiki/popup-enable-proxy-on.png|alt=popup-enable-proxy-on]]
+
 Please note that all the traffic from browser will be sent to the proxy of operation system.
