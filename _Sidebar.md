@@ -9,5 +9,6 @@
   * [Proxy Servers﻿](https://github.com/salarcode/SmartProxy/wiki/Proxy-Servers)
   * Proxy Server Subscriptions﻿
   * Smart Profiles﻿
+    * Proxy Rules
   * Proxyable Resources﻿
   * Backup/Restore﻿
