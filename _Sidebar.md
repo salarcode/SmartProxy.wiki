@@ -6,7 +6,7 @@
 * Reference Guide
   * [Proxy Modes](https://github.com/salarcode/SmartProxy/wiki/Proxy-Modes)
   * [General Options﻿](https://github.com/salarcode/SmartProxy/wiki/General-Options)
-  * Proxy Servers﻿
+  * [Proxy Servers﻿](https://github.com/salarcode/SmartProxy/wiki/Proxy-Servers)
   * Proxy Server Subscriptions﻿
   * Smart Profiles﻿
   * Proxyable Resources﻿
