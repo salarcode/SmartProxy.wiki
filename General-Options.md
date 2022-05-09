@@ -11,7 +11,7 @@ Synchronizing means that you can share your setting of SmartProxy between pcs, l
 
 To enable Syncing first you need to login to your browser, the steps to do this is different in each browser, here is the guide for each supported browser by SmartProxy
 
-* Chrome[Chrome](https://support.google.com/chrome/answer/185277)
+* [Chrome](https://support.google.com/chrome/answer/185277)
 * [Firefox](https://support.mozilla.org/en-US/kb/sync-bookmarks-tabs-history-and-passwords-android)
 * [Edge](https://support.microsoft.com/en-us/microsoft-edge/sign-in-to-sync-microsoft-edge-across-devices-e6ffa79b-ed52-aa32-47e2-5d5597fe4674)
 
