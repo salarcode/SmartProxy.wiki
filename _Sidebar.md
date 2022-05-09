@@ -5,7 +5,7 @@
   * [Privacy Notice](https://github.com/salarcode/SmartProxy/wiki/Privacy)
 * Reference Guide
   * [Proxy Modes](https://github.com/salarcode/SmartProxy/wiki/Proxy-Modes)
-  * General Options﻿
+  * [General Options﻿](https://github.com/salarcode/SmartProxy/wiki/General-Options)
   * Proxy Servers﻿
   * Proxy Server Subscriptions﻿
   * Smart Profiles﻿
