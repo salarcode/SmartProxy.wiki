@@ -1,6 +1,6 @@
 Firefox for Android Stable supports just a few extensions currently and this doesn't seem to change anytime soon according to an ex-employee.
 
-Mozilla has created an option for advanced used in Firefox Nightly to install extensions in their own risk of bugs and issues. We can use this feature to install SmartProxy.
+Mozilla has created an option for advanced user in Firefox Nightly to install extensions. We can use this feature to install SmartProxy.
 
 ## How to Enable Full Add-ons Support in Firefox Nightly
 * [Download Firefox Nightly from Google Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
