@@ -23,7 +23,7 @@ Mozilla has created an option for advanced user in Firefox Nightly to install ex
 
 You can create your own collection but you need to have a Firefox account. By creating your own collection you can add any extensions you want to Firefox. Just remember to update the User ID and Collection in the settings for that first.
 
-Here are all the steps:
+## Here are all the steps:
 
 ![image](https://user-images.githubusercontent.com/1272095/190853710-f1da5b5c-2033-4784-b976-b4df4a647d44.png)
 
