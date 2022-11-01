@@ -1,6 +1,7 @@
 Proxy servers are the essential part of SmartProxy, you will need to have at least one defined in this page in order to use other features of this addon.
 
 Here in this tab you can define the proxy server and also select the default one if you have defined more than one.
+![image](https://user-images.githubusercontent.com/1272095/199141243-09e99340-3b63-4b74-8a9f-029a87cd59e8.png)
 
 ## Default Proxy Server
 In this dropdown you can select the the main global default proxy server for the addon to work with. When we say the default it implies that there are other ways of defining the selected proxy server for a connection/request. Here is the order of proxy servers selection:
@@ -16,6 +17,7 @@ If there is no proxy server defined SmartProxy will not function and it will lik
 Here you can define the proxies. The available actions are that we will explain: Add Server, Edit, Delete, Import Proxies, Export Proxies and Clear all.
 ## Proxy Server Details in SmartProxy
 If you press Add or Edit you will see this popup modal. Here are the fields:
+![image](https://user-images.githubusercontent.com/1272095/199141331-4f43a80b-c44c-48ae-bb9d-389313c03da4.png)
 
 * **Server Name**. Must be unique. Will be used in selection dropdowns in different places.
 * **Server Address**. Can be anything, IP4, IP6 or a web address.
@@ -46,6 +48,8 @@ Here is a sample exported file:
 127.0.0.1:8888 [HTTP] [Fiddler]
 ```
 ## Importing Proxies
+![image](https://user-images.githubusercontent.com/1272095/199141386-4a1a0690-6bf5-401e-8ddc-60c30a1d71d3.png)
+
 If you have a list of proxies file or have found a linst in internet you can easily import them in SmartProxy. From the Import Proxy List modal you have two options of eaither selecting the physical list file from your or just pasting them in Proxy list text box.
 
 Then you can select to how import should work:
