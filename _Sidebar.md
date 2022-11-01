@@ -13,5 +13,5 @@
     * [Add New Smart Profile﻿](https://github.com/salarcode/SmartProxy/wiki/Add-New-Smart-Profile)
     * [Proxy Rules](https://github.com/salarcode/SmartProxy/wiki/Proxy-Rules)
     * [Import Rules](https://github.com/salarcode/SmartProxy/wiki/Import-Rules)
-  * [Proxyable Resources﻿](https://github.com/salarcode/SmartProxy/wiki/Proxyable-Resources﻿)
+  * [Proxyable Resources﻿](https://github.com/salarcode/SmartProxy/wiki/Proxyable-Resources)
   * [Backup/Restore﻿](https://github.com/salarcode/SmartProxy/wiki/Backup-Restore)
