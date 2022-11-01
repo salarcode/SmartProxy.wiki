@@ -8,8 +8,10 @@
   * [Proxy Modes](https://github.com/salarcode/SmartProxy/wiki/Proxy-Modes)
   * [General Options﻿](https://github.com/salarcode/SmartProxy/wiki/General-Options)
   * [Proxy Servers﻿](https://github.com/salarcode/SmartProxy/wiki/Proxy-Servers)
-  * Proxy Server Subscriptions﻿
-  * Smart Profiles﻿
-    * Proxy Rules
-  * Proxyable Resources﻿
-  * Backup/Restore﻿
+  * [Proxy Server Subscriptions﻿](https://github.com/salarcode/SmartProxy/wiki/Proxy-Server-Subscriptions)
+  * [Smart Profiles﻿](https://github.com/salarcode/SmartProxy/wiki/Smart-Profiles)
+    * [Add New Smart Profile﻿](https://github.com/salarcode/SmartProxy/wiki/Add-New-Smart-Profile)
+    * [Proxy Rules](https://github.com/salarcode/SmartProxy/wiki/Proxy-Rules)
+    * [Import Rules](https://github.com/salarcode/SmartProxy/wiki/Import-Rules)
+  * [Proxyable Resources﻿](https://github.com/salarcode/SmartProxy/wiki/Proxyable-Resources﻿)
+  * [Backup/Restore﻿](https://github.com/salarcode/SmartProxy/wiki/Backup-Restore)
