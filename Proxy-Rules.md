@@ -76,6 +76,12 @@ Very similar to `Host Wildcard (Match Pattern)` but instead of hostname the whol
 
 Also the patterns should accommodate for Url matching otherwise they won't be accepted.
 
+ Here are some examples:
+| Host Wildcard (Match Pattern) | Match | Doesn’t Match |
+| -------- | -------- | -------- |
+| `*://*.example.com/*` |   |    |
+| `*://*.sub.example.com/*` |   |   |
+| `*://*.example.com:8080/*` |   |   |
 
 ### Host regex
 TBC...
