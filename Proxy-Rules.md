@@ -23,7 +23,25 @@ Matches root domain and all subdomains of the expression.
 
 From this list the type `DomainSubdomain` is the one that is used when a new rule is added from the popup menu of the browser. That is the simplest and also fastest in terms of performance impact.
 
-Let's dig into the details of each type.
+**What is Host?**
+
+Host is used in rules so it is important to know the exact meaning.
+As per MDN :
+
+> The host property of the URL interface is a string containing the host, that is the hostname, and then, if the port of the URL is nonempty, a ':', followed by the port of the URL. 
+
+```
+let url = new URL('https://developer.mozilla.org/en-US/docs/Web/API/URL/host');
+console.log(url.host); // "developer.mozilla.org"
+
+url = new URL('https://developer.mozilla.org:443/en-US/docs/Web/API/URL/host');
+console.log(url.host); // "developer.mozilla.org"
+// The port number is not included because 443 is the scheme's default port
+
+url = new URL('https://developer.mozilla.org:4097/en-US/docs/Web/API/URL/host');
+console.log(url.host); // "developer.mozilla.org:4097"
+```
+Now that the meaning is clear let's dig into the details of each rule type.
 
 ### DomainSubdomain
 
