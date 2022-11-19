@@ -23,12 +23,12 @@ Matches root domain and all subdomains of the expression.
 
 From this list the type `DomainSubdomain` is the one that is used when a new rule is added from the popup menu of the browser. That is the simplest and also fastest in terms of performance impact.
 
-**What is Host?**
+**What is a Host?**
 
-Host is used in rules so it is important to know the exact meaning.
-As per MDN :
+Host is used in rules a lot so it is important to know the exact meaning.
 
-> The host property of the URL interface is a string containing the host, that is the hostname, and then, if the port of the URL is nonempty, a ':', followed by the port of the URL. 
+[As per MDN](https://developer.mozilla.org/en-US/docs/Web/API/URL/host):
+> The host property of the URL interface is a string containing the host, that is the hostname, and then, if the port of the URL is nonempty, a ':', followed by the port of the URL.
 
 ```
 let url = new URL('https://developer.mozilla.org/en-US/docs/Web/API/URL/host');
@@ -45,7 +45,8 @@ Now that the meaning is clear let's dig into the details of each rule type.
 
 ### DomainSubdomain
 
-This type of rule only requires the `Rule Source Domain` which lets call it rule expression here.
+This type of rule only requires the `Rule Source Domain`.
+
 The rule is very simple, host name will be used to match the rule expression and also its subdomains.
 
 | DomainSubdomain | Match | Doesn’t Match |
@@ -59,9 +60,23 @@ The rule is very simple, host name will be used to match the rule expression and
 
 
 ### Host Wildcard (Match Pattern)
-TBC...
+In short Match Patterns are simple versions of Regex specialised for URLs. If you want to read more about it [please head to MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Match_patterns).
+
+With this rule Host name will be used for matching. The patterns should accommodate for the hostname matching only otherwise they won't be accepted.
+
+ Here are some examples:
+| Host Wildcard (Match Pattern) | Match | Doesn’t Match |
+| -------- | -------- | -------- |
+| `*.example.com/*` |   |    |
+| `*.sub.example.com/*` |   |   |
+| `*.example.com:8080/*` |   |   |
+
 ### Url Wildcard (Match Pattern)
-TBC...
+Very similar to `Host Wildcard (Match Pattern)` but instead of hostname the whole Url of the request will be used for matching.
+
+Also the patterns should accommodate for Url matching otherwise they won't be accepted.
+
+
 ### Host regex
 TBC...
 ### Url regex
