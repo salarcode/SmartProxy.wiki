@@ -3,6 +3,8 @@ Rules can be defined from the Add Rule popup window or from the popup menu in th
 
 In order to understand the rules you should know their types.
 
+![image](https://user-images.githubusercontent.com/1272095/202847091-450cd4a0-71e8-475b-985b-d820d0925ba2.png)
+
 ## Rule Types
 Currently these are the types of the rules that can be used to add rules within a Smart Rule profile.
 
