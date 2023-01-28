@@ -4,8 +4,8 @@ First we need to enable diagnostics and then we need to download them.
 # Enabling Diagnostics
 
 Open `Settings` page and look for a faded `diag?` word on the bottom left of the page.
-![image](https://user-images.githubusercontent.com/1272095/215234006-e51014fc-b7bc-4a90-bb3b-b934ef1a6d3b.png)
 
+![image](https://user-images.githubusercontent.com/1272095/215234006-e51014fc-b7bc-4a90-bb3b-b934ef1a6d3b.png)
 
 
 Click on that and confirm `Are you sure to enable diagnostics?` message. Then you'll be notified that diagnostics are enabled and a new tab will bring you here (..again? :)
