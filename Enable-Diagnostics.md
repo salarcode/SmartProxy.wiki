@@ -49,4 +49,4 @@ Now that `Console` is open enter command `copy(SmartProxyGetDiagLogs())`. This w
 Please send the logs as instructed via email to the devs.
 
 # WARNING
-The diagnostics information may or will contain sensitive information like the pages you've visited (full url only) and or the proxy servers you have added to your extension with their username/passwords. DO NOT SHARE THE LOGS in public.
+The diagnostics information most likely will contain sensitive information like the pages you've visited (full url only) or the proxy servers you have added to your extension with their username/passwords. DO NOT SHARE THE LOGS in public.
