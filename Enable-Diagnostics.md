@@ -24,8 +24,9 @@ Simply click on the `diag?` word again and you'll be receive a download containi
 
 ![image](https://user-images.githubusercontent.com/1272095/215234020-6ab10804-5596-4902-87cc-0552d86b12f1.png)
 
+You are done and don't need to the next step. 👍 
 
-### Use console
+# Download diagnostics using console (advanced)
 Another way of downloading the logs is from debugging console
 
 ### Google Chrome
@@ -48,9 +49,4 @@ Now that `Console` is open enter command `copy(SmartProxyGetDiagLogs())`. This w
 Please send the logs as instructed via email to the devs.
 
 # WARNING
-The diagnostics information may or will contain sensitive information like the pages you've visited (url only) and or the proxy servers you have added to your extension with their username/passwords. DO NOT SHARE THE LOGS in public.
-
-
-
-
-
+The diagnostics information may or will contain sensitive information like the pages you've visited (full url only) and or the proxy servers you have added to your extension with their username/passwords. DO NOT SHARE THE LOGS in public.
